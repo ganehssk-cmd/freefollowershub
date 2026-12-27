@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FreeFollowers Hub — Instagram Growth Trial</title>
+<style>
+:root{--bg:#0b1020;--panel:#141c32;--muted:#a9b5d0;--text:#f5f7ff;--accent:#8b5cf6;--accent2:#ec4899;--line:#293451}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:radial-gradient(circle at 80% 0%,#35205e 0,transparent 35%),var(--bg);color:var(--text)}
+.wrap{max-width:980px;margin:auto;padding:24px}.nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:10px 0 28px}.brand{font-weight:800;font-size:20px}.brand span{color:#c4a7ff}.tag{border:1px solid var(--line);border-radius:99px;padding:7px 12px;color:var(--muted);font-size:12px}
+.hero{padding:36px 0 26px;max-width:760px}.eyebrow{color:#c4a7ff;font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase}.hero h1{font-size:clamp(34px,7vw,60px);line-height:1.05;margin:14px 0}.hero p{font-size:17px;color:var(--muted);line-height:1.65}
+.grid{display:grid;grid-template-columns:1.1fr .9fr;gap:18px;margin:24px 0}.card{background:rgba(20,28,50,.94);border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:0 18px 60px #0003}.card h2{margin:0 0 8px;font-size:21px}.sub{color:var(--muted);font-size:14px;line-height:1.5}
+label{display:block;font-size:14px;margin:18px 0 7px;color:#dce3f5}input,select{width:100%;padding:14px;border-radius:12px;border:1px solid #384666;background:#0d1528;color:white;font-size:16px;outline:none}input:focus,select:focus{border-color:#a78bfa}
+button{margin-top:18px;border:0;border-radius:12px;padding:14px 18px;width:100%;font-weight:800;font-size:16px;color:white;background:linear-gradient(100deg,var(--accent),var(--accent2));cursor:pointer}
+.note{margin-top:12px;font-size:12px;color:var(--muted);line-height:1.5}.result{display:none;margin-top:16px;padding:14px;border-radius:12px;background:#0d2a27;border:1px solid #23645a;color:#c7fff0;line-height:1.5}
+.stat{font-size:40px;font-weight:850;margin:10px 0;color:#d8c7ff}.steps{display:grid;gap:12px;margin-top:16px}.step{display:flex;gap:12px;align-items:flex-start}.num{flex:0 0 30px;height:30px;border-radius:10px;background:#302456;display:grid;place-items:center;color:#d8c7ff;font-weight:800}.step b{display:block;margin-bottom:3px}.step span{font-size:13px;color:var(--muted);line-height:1.45}
+footer{padding:28px 0 10px;color:var(--muted);font-size:12px;line-height:1.6;border-top:1px solid var(--line);margin-top:28px}
+@media(max-width:720px){.grid{grid-template-columns:1fr}.wrap{padding:18px}.hero{padding-top:24px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="nav"><div class="brand">✨ <span>FreeFollowers</span> Hub</div><div class="tag">FREE GROWTH TRIAL</div></header>
+  <main>
+    <section class="hero">
+      <div class="eyebrow">Grow your community</div>
+      <h1>Instagram par apni <span style="color:#c4a7ff">real audience</span> banao.</h1>
+      <p>Apna username add karke free growth plan paayein. Yeh demo aapko content aur audience-building ke practical steps deta hai — followers instantly bhejne ka claim nahi karta.</p>
+    </section>
+    <section class="grid">
+      <div class="card">
+        <h2>Free growth trial</h2>
+        <p class="sub">Sirf public username chahiye. Password ya OTP kabhi share na karein.</p>
+        <form id="growthForm">
+          <label for="username">Instagram username</label>
+          <input id="username" placeholder="@yourusername" maxlength="30" required>
+          <label for="goal">Aapka growth goal</label>
+          <select id="goal"><option>10,000 followers tak long-term goal</option><option>1,000 followers tak growth plan</option><option>Engagement improve karna</option></select>
+          <button type="submit">Mera free plan banao →</button>
+        </form>
+        <div class="result" id="result" role="status"></div>
+        <p class="note">Note: Yeh website template hai. Isme Instagram login, password collection, bots ya automatic follow/unfollow feature nahi hai.</p>
+      </div>
+      <aside class="card">
+        <h2>Trial mein kya milega?</h2>
+        <div class="stat">₹0 <span style="font-size:14px;color:#a9b5d0;font-weight:500">/ free</span></div>
+        <p class="sub">Aapke account ke liye ek simple starter checklist.</p>
+        <div class="steps">
+          <div class="step"><div class="num">1</div><div><b>Profile ready karein</b><span>Clear bio, profile photo aur ek consistent topic rakhein.</span></div></div>
+          <div class="step"><div class="num">2</div><div><b>Useful Reels post karein</b><span>Original videos, clear opening aur readable captions use karein.</span></div></div>
+          <div class="step"><div class="num">3</div><div><b>Community se connect karein</b><span>Comments ka genuine reply dein aur similar creators ke saath collaborate karein.</span></div></div>
+        </div>
+      </aside>
+    </section>
+  </main>
+  <footer>Disclaimer: FreeFollowers Hub ek independent demo concept hai, Instagram/Meta se affiliated nahi. Follower count ya reach ki guarantee nahi di jaati. Instagram password, OTP ya recovery code kisi third-party site par enter na karein.</footer>
+</div>
+<script>
+document.getElementById('growthForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  const raw=document.getElementById('username').value.trim().replace(/^@/,'');
+  const result=document.getElementById('result');
+  if(!/^[A-Za-z0-9._]{1,30}$/.test(raw)){result.style.display='block';result.textContent='Username sahi format mein enter karein.';return;}
+  result.style.display='block';
+  result.innerHTML='<strong>@'+raw+'</strong> ke liye aapka free starter plan ready hai!<br>• Hafte mein 3–5 original Reels ka schedule banayein.<br>• Har post mein ek clear topic aur useful caption rakhein.<br>• Insights mein watch time, saves aur shares track karein.';
+});
+</script>
+</body>
+</html>
